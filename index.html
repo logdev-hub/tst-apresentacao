@@ -1,0 +1,1315 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Apresentação interativa sobre oratória, postura profissional e montagem de slides para alunos de Técnico em Segurança do Trabalho.">
+    <title>Técnicas de Apresentação para TST</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Barra superior fixa com controles da apresentação. -->
+    <header class="topbar" aria-label="Controles da apresentação">
+      <div class="brand-lockup">
+        <span class="brand-mark"><i class="bi bi-shield-check"></i></span>
+        <div>
+          <strong>TST Presentation Lab</strong>
+          <small>Oratória, postura e slides profissionais</small>
+        </div>
+      </div>
+
+      <div class="progress-shell" aria-label="Progresso dos slides">
+        <div class="progress-label">
+          <span id="slideTitle">Capa</span>
+          <span id="slideCounter">1 / 33</span>
+        </div>
+        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+      </div>
+
+      <div class="timer-widget" aria-label="Cronômetro de apresentação">
+        <button id="timerToggle" class="icon-button" type="button" title="Iniciar ou pausar cronômetro">
+          <i class="bi bi-play-fill"></i>
+        </button>
+        <button id="timerReset" class="icon-button" type="button" title="Reiniciar cronômetro">
+          <i class="bi bi-arrow-clockwise"></i>
+        </button>
+        <div class="time-readout">
+          <span id="timerDisplay">00:00</span>
+          <small id="timeSignal">Pronto</small>
+        </div>
+        <div class="time-meter" aria-hidden="true"><span id="timeMeter"></span></div>
+      </div>
+
+      <div class="control-cluster">
+        <button id="presentationMode" class="icon-button" type="button" title="Modo apresentação">
+          <i class="bi bi-easel2"></i>
+        </button>
+        <button id="fullscreenBtn" class="icon-button" type="button" title="Tela cheia">
+          <i class="bi bi-arrows-fullscreen"></i>
+        </button>
+        <button id="printBtn" class="icon-button" type="button" title="Imprimir ou salvar em PDF">
+          <i class="bi bi-printer"></i>
+        </button>
+      </div>
+    </header>
+
+    <main id="deck" class="deck" aria-live="polite">
+      <!-- SLIDE 1 -->
+      <section class="slide hero-slide active" data-title="Capa" style="--hero-image: url('assets/imagens/hero-industrial.png')">
+        <div class="slide-inner hero-content">
+          <span class="eyebrow">Treinamento corporativo para Técnico em Segurança do Trabalho</span>
+          <h1>Técnicas de Apresentação, Oratória e Postura Profissional</h1>
+          <p class="lead">Como montar slides claros, falar com autoridade e conduzir treinamentos que realmente mudam comportamento.</p>
+          <div class="hero-quote">
+            <i class="bi bi-quote"></i>
+            <span>A comunicação correta pode evitar acidentes antes que eles existam.</span>
+          </div>
+          <div class="hero-stats">
+            <div><strong>33</strong><span>slides práticos</span></div>
+            <div><strong>10</strong><span>perguntas no quiz</span></div>
+            <div><strong>4</strong><span>casos aplicados</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 2 -->
+      <section class="slide" data-title="Por que isso importa?">
+        <div class="slide-inner">
+          <span class="section-kicker">Bloco 1 | Introdução</span>
+          <h2>Por que comunicação salva vidas? ⚠️</h2>
+          <p class="slide-lead">No TST, comunicar mal não é apenas um problema de estética ou nervosismo. É um risco operacional.</p>
+
+          <div class="scenario-band">
+            <div class="scenario-icon"><i class="bi bi-cone-striped"></i></div>
+            <div>
+              <h3>Mini cenário prático</h3>
+              <p>Em uma integração, o técnico fala por 40 minutos lendo slides cheios de texto. Um operador novo não entende o bloqueio de energia, tem vergonha de perguntar e, dias depois, executa uma manutenção sem checar a fonte residual.</p>
+            </div>
+          </div>
+
+          <div class="impact-grid">
+            <article class="impact-card">
+              <span class="emoji">🔊</span>
+              <h3>Mensagem confusa</h3>
+              <p>Regras importantes viram ruído quando a fala não tem foco, exemplo e conclusão.</p>
+            </article>
+            <article class="impact-card">
+              <span class="emoji">🚧</span>
+              <h3>Baixa adesão</h3>
+              <p>Treinamento mal conduzido reduz participação e aumenta atalhos inseguros.</p>
+            </article>
+            <article class="impact-card">
+              <span class="emoji">🧯</span>
+              <h3>Consequência real</h3>
+              <p>Uma orientação mal entendida pode gerar incidente, afastamento, parada e custo.</p>
+            </article>
+            <article class="impact-card">
+              <span class="emoji">✅</span>
+              <h3>Cultura forte</h3>
+              <p>Comunicação clara transforma procedimento em comportamento observado.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 3 -->
+      <section class="slide" data-title="Onde o TST precisa apresentar?">
+        <div class="slide-inner">
+          <span class="section-kicker">Mapa de aplicação</span>
+          <h2>Onde o TST precisa apresentar? 👷</h2>
+          <p class="slide-lead">O técnico fala para públicos diferentes: operação, liderança, terceiros, CIPA, auditoria e novos colaboradores. Cada situação exige objetivo e linguagem.</p>
+
+          <div class="interactive-grid">
+            <button class="interactive-card" type="button">
+              <i class="bi bi-chat-left-text"></i>
+              <strong>DDS</strong>
+              <span>Conversa curta, direta e aplicável ao turno.</span>
+              <em>Gancho: risco do dia + ação esperada.</em>
+            </button>
+            <button class="interactive-card" type="button">
+              <i class="bi bi-megaphone"></i>
+              <strong>SIPAT</strong>
+              <span>Conteúdo leve, participativo e memorável.</span>
+              <em>Gancho: dinâmica, história e compromisso.</em>
+            </button>
+            <button class="interactive-card" type="button">
+              <i class="bi bi-search"></i>
+              <strong>Investigação</strong>
+              <span>Fatos, linha do tempo, causas e barreiras.</span>
+              <em>Gancho: evidência, não opinião.</em>
+            </button>
+            <button class="interactive-card" type="button">
+              <i class="bi bi-person-plus"></i>
+              <strong>Integração</strong>
+              <span>Orientação inicial com regras não negociáveis.</span>
+              <em>Gancho: como trabalhar sem se expor.</em>
+            </button>
+            <button class="interactive-card" type="button">
+              <i class="bi bi-clipboard2-check"></i>
+              <strong>APR</strong>
+              <span>Riscos, controles e sequência segura da tarefa.</span>
+              <em>Gancho: antes, durante e depois.</em>
+            </button>
+            <button class="interactive-card" type="button">
+              <i class="bi bi-people"></i>
+              <strong>Reuniões</strong>
+              <span>Atualização, decisão e alinhamento rápido.</span>
+              <em>Gancho: problema, impacto e encaminhamento.</em>
+            </button>
+            <button class="interactive-card" type="button">
+              <i class="bi bi-patch-check"></i>
+              <strong>Auditorias</strong>
+              <span>Demonstração de conformidade e evidências.</span>
+              <em>Gancho: requisito + prática + registro.</em>
+            </button>
+            <button class="interactive-card" type="button">
+              <i class="bi bi-tools"></i>
+              <strong>Treinamentos</strong>
+              <span>Procedimento, demonstração e avaliação.</span>
+              <em>Gancho: fazer junto, observar e corrigir.</em>
+            </button>
+            <button class="interactive-card" type="button">
+              <i class="bi bi-bullseye"></i>
+              <strong>Campanhas</strong>
+              <span>Reforço preventivo com mensagem simples.</span>
+              <em>Gancho: uma atitude por semana.</em>
+            </button>
+            <button class="interactive-card" type="button">
+              <i class="bi bi-bar-chart-line"></i>
+              <strong>Liderança</strong>
+              <span>Indicadores, risco financeiro e decisão.</span>
+              <em>Gancho: dado + consequência + pedido.</em>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 4 -->
+      <section class="slide" data-title="O que torna ruim?">
+        <div class="slide-inner">
+          <span class="section-kicker">Diagnóstico</span>
+          <h2>O que torna uma apresentação ruim? 🎤</h2>
+          <p class="slide-lead">A audiência percebe rapidamente quando o apresentador não organizou o raciocínio. Em segurança, isso reduz confiança na mensagem.</p>
+
+          <div class="bad-good-grid">
+            <article class="danger-panel">
+              <h3><i class="bi bi-x-octagon"></i> Sinais de alerta</h3>
+              <ul class="icon-list">
+                <li>❌ Leitura integral do slide.</li>
+                <li>❌ Voz monótona e baixa.</li>
+                <li>❌ Excesso de texto e siglas sem explicação.</li>
+                <li>❌ Postura fechada, olhar no chão e braços cruzados.</li>
+                <li>❌ Nervosismo sem controle.</li>
+                <li>❌ Falta de domínio do processo apresentado.</li>
+              </ul>
+            </article>
+            <article class="success-panel">
+              <h3><i class="bi bi-check-circle"></i> Como fica profissional</h3>
+              <div class="visual-example">
+                <div class="fake-slide bad">
+                  <span class="fake-title">NR-12</span>
+                  <p>O operador deve observar todos os itens descritos no procedimento operacional padronizado antes, durante e depois da execução...</p>
+                  <p>Conforme orientação, é importante cumprir integralmente os requisitos...</p>
+                </div>
+                <div class="fake-slide good">
+                  <span class="fake-title">Bloqueio antes da intervenção</span>
+                  <strong>3 passos</strong>
+                  <p>Desligar. Bloquear. Testar energia zero.</p>
+                  <i class="bi bi-lock-fill"></i>
+                </div>
+              </div>
+              <p class="note">Slide bom é apoio visual. A explicação vem do apresentador.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 5 -->
+      <section class="slide" data-title="Princípios visuais">
+        <div class="slide-inner">
+          <span class="section-kicker">Bloco 2 | Montagem de slides</span>
+          <h2>Princípios visuais para slides profissionais 🖥️</h2>
+          <p class="slide-lead">Um slide profissional orienta o olhar. Ele mostra o que é importante antes que o aluno precise ler tudo.</p>
+
+          <div class="principles-grid">
+            <article>
+              <i class="bi bi-layers"></i>
+              <h3>Hierarquia</h3>
+              <p>Título forte, mensagem central e detalhe secundário. O público entende a prioridade.</p>
+            </article>
+            <article>
+              <i class="bi bi-align-center"></i>
+              <h3>Alinhamento</h3>
+              <p>Elementos alinhados parecem intencionais e facilitam comparação.</p>
+            </article>
+            <article>
+              <i class="bi bi-circle-half"></i>
+              <h3>Contraste</h3>
+              <p>Texto escuro em fundo claro ou texto claro em fundo escuro. Sem meio-termo.</p>
+            </article>
+            <article>
+              <i class="bi bi-arrows-expand"></i>
+              <h3>Espaçamento</h3>
+              <p>Respiro visual evita cansaço e aumenta percepção de qualidade.</p>
+            </article>
+            <article>
+              <i class="bi bi-repeat"></i>
+              <h3>Repetição</h3>
+              <p>Cores, ícones e estilos repetidos criam identidade e ordem.</p>
+            </article>
+            <article>
+              <i class="bi bi-diagram-3"></i>
+              <h3>Organização</h3>
+              <p>Um slide, uma mensagem. Quando houver sequência, use fluxos e etapas.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 6 -->
+      <section class="slide" data-title="Regra da simplicidade">
+        <div class="slide-inner">
+          <span class="section-kicker">Antes e depois</span>
+          <h2>A regra da simplicidade 📋</h2>
+          <p class="slide-lead">Se tudo parece importante, nada parece importante. Um bom slide reduz a carga mental e deixa a fala fazer o trabalho técnico.</p>
+
+          <div class="comparison-board">
+            <article class="comparison-card wrong">
+              <div class="comparison-header">
+                <span>Slide ruim</span>
+                <i class="bi bi-x-lg"></i>
+              </div>
+              <h3>Procedimento de empilhadeira</h3>
+              <p>Antes de operar a empilhadeira é necessário preencher checklist, observar buzina, freios, garfos, pneus, bateria, piso, limite de velocidade, pedestres, sinalização, visibilidade, cinto...</p>
+              <p>Também deve ser analisado o ambiente, a rota e a carga.</p>
+            </article>
+
+            <article class="comparison-card right">
+              <div class="comparison-header">
+                <span>Slide profissional</span>
+                <i class="bi bi-check-lg"></i>
+              </div>
+              <h3>Empilhadeira: antes de sair</h3>
+              <div class="three-step">
+                <div><i class="bi bi-clipboard-check"></i><strong>Checklist</strong></div>
+                <div><i class="bi bi-signpost-split"></i><strong>Rota</strong></div>
+                <div><i class="bi bi-box-seam"></i><strong>Carga</strong></div>
+              </div>
+              <p>Explique os detalhes falando. O slide só fixa a sequência.</p>
+            </article>
+          </div>
+
+          <div class="rule-strip">
+            <strong>Regra prática:</strong>
+            <span>1 ideia principal + até 3 apoios visuais + exemplo operacional.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 7 -->
+      <section class="slide" data-title="Fontes e legibilidade">
+        <div class="slide-inner">
+          <span class="section-kicker">Legibilidade</span>
+          <h2>Fontes e leitura à distância 🔎</h2>
+          <p class="slide-lead">A pergunta não é "consigo ler no notebook?". A pergunta correta é: "a última fileira consegue entender em 5 segundos?".</p>
+
+          <div class="font-demo">
+            <div class="font-card readable">
+              <span>Correto</span>
+              <h3>Use fonte sem serifa</h3>
+              <p>Títulos grandes, frases curtas e contraste forte.</p>
+            </div>
+            <div class="font-card unreadable">
+              <span>Problema</span>
+              <h3>Texto pequeno demais</h3>
+              <p>Este texto representa um parágrafo longo, comprimido e pouco legível para sala, auditório ou área operacional.</p>
+            </div>
+          </div>
+
+          <div class="tip-columns">
+            <article>
+              <h3>Tamanhos seguros</h3>
+              <ul>
+                <li>Título: 36 a 56 px.</li>
+                <li>Subtítulo: 24 a 32 px.</li>
+                <li>Texto de apoio: 20 a 28 px.</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Evite</h3>
+              <ul>
+                <li>Parágrafos completos no slide.</li>
+                <li>Fontes decorativas em conteúdo técnico.</li>
+                <li>Texto amarelo sobre fundo branco.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 8 -->
+      <section class="slide" data-title="Uso de cores">
+        <div class="slide-inner">
+          <span class="section-kicker">Cores com função</span>
+          <h2>Como usar cores sem poluir o slide 🎯</h2>
+          <p class="slide-lead">Em segurança, cor não é decoração. Cor comunica status, alerta, prioridade e conformidade.</p>
+
+          <div class="color-lab">
+            <article class="color-chaos">
+              <h3>Excesso</h3>
+              <div class="chaos-bars">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <p>Muitas cores competindo tiram autoridade e dificultam a leitura.</p>
+            </article>
+            <article class="palette-card">
+              <h3>Paleta TST profissional</h3>
+              <div class="swatches">
+                <span style="--swatch:#10233f">Azul industrial</span>
+                <span style="--swatch:#f97316">Laranja segurança</span>
+                <span style="--swatch:#facc15">Amarelo alerta</span>
+                <span style="--swatch:#16a34a">Verde conformidade</span>
+                <span style="--swatch:#f8fafc">Branco técnico</span>
+              </div>
+              <p>Escolha uma cor dominante, uma de destaque e neutros para organizar o conteúdo.</p>
+            </article>
+          </div>
+
+          <div class="status-row">
+            <span class="status-chip risk">Risco crítico</span>
+            <span class="status-chip warning">Atenção</span>
+            <span class="status-chip ok">Controle eficaz</span>
+            <span class="status-chip neutral">Informação</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 9 -->
+      <section class="slide" data-title="Uso de imagens">
+        <div class="slide-inner">
+          <span class="section-kicker">Imagem com contexto</span>
+          <h2>Como utilizar imagens em treinamentos 🦺</h2>
+          <p class="slide-lead">Imagem boa mostra o comportamento esperado ou o risco real. Imagem ruim é genérica, escura, sem relação com a tarefa ou cheia de elementos competindo.</p>
+
+          <div class="image-method">
+            <article class="image-panel relevant">
+              <div class="photo-placeholder">
+                <i class="bi bi-person-workspace"></i>
+                <span>Operador ajustando EPI antes da tarefa</span>
+              </div>
+              <h3>Relevante</h3>
+              <p>Use imagens da tarefa, do local, do equipamento ou de uma situação muito parecida.</p>
+            </article>
+            <article class="image-panel polluted">
+              <div class="photo-placeholder">
+                <i class="bi bi-images"></i>
+                <span>Foto genérica com muitos elementos</span>
+              </div>
+              <h3>Poluída</h3>
+              <p>Evite imagens que exigem muita explicação para o aluno entender o ponto.</p>
+            </article>
+            <article class="image-panel composed">
+              <div class="photo-placeholder">
+                <i class="bi bi-crop"></i>
+                <span>Recorte mostrando o detalhe crítico</span>
+              </div>
+              <h3>Composição</h3>
+              <p>Aproxime o detalhe: trava, guarda, etiqueta, ponto de ancoragem ou rota de fuga.</p>
+            </article>
+          </div>
+
+          <div class="coach-note">
+            <i class="bi bi-lightbulb"></i>
+            <span>Ao usar imagem real da empresa, remova dados sensíveis e preserve pessoas quando necessário.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 10 -->
+      <section class="slide" data-title="Como apresentar dados">
+        <div class="slide-inner">
+          <span class="section-kicker">Indicadores</span>
+          <h2>Como apresentar dados sem perder clareza 📊</h2>
+          <p class="slide-lead">Dados precisam responder a três perguntas: o que aconteceu, por que importa e qual decisão precisa ser tomada.</p>
+
+          <div class="dashboard">
+            <article class="kpi-card danger">
+              <span>Acidentes com afastamento</span>
+              <strong>4</strong>
+              <small>+2 vs. trimestre anterior</small>
+            </article>
+            <article class="kpi-card warning">
+              <span>Quase acidentes</span>
+              <strong>18</strong>
+              <small>62% em movimentação de carga</small>
+            </article>
+            <article class="kpi-card ok">
+              <span>Aderência a DDS</span>
+              <strong>91%</strong>
+              <small>Meta: 95%</small>
+            </article>
+            <article class="kpi-card neutral">
+              <span>Inspeções concluídas</span>
+              <strong>127</strong>
+              <small>12 pendências críticas</small>
+            </article>
+          </div>
+
+          <div class="chart-grid">
+            <div class="bar-chart" aria-label="Gráfico fictício de causas">
+              <div style="--value:82%"><span>Mov. carga</span></div>
+              <div style="--value:56%"><span>Máquinas</span></div>
+              <div style="--value:44%"><span>Queda</span></div>
+              <div style="--value:31%"><span>Químicos</span></div>
+            </div>
+            <div class="data-message">
+              <h3>Mensagem executiva</h3>
+              <p>O foco do trimestre deve ser rota de pedestres, segregação de empilhadeiras e reforço de checklist antes da operação.</p>
+              <button class="micro-reveal" type="button" data-reveal-target="dataTip">Ver estrutura recomendada</button>
+              <p id="dataTip" class="hidden-tip">Use: dado principal + causa provável + risco do negócio + ação solicitada + prazo.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 11 -->
+      <section class="slide" data-title="Treinamento visual">
+        <div class="slide-inner">
+          <span class="section-kicker">Exemplo aplicado</span>
+          <h2>Como montar um treinamento visual: uso correto de EPI 🦺</h2>
+          <p class="slide-lead">Um treinamento visual alterna explicação, demonstração, prática e checagem. O aluno precisa ver e fazer.</p>
+
+          <div class="timeline">
+            <div class="timeline-step">
+              <span>1</span>
+              <h3>Risco</h3>
+              <p>Mostre o agente: ruído, projeção, corte, queda, produto químico.</p>
+            </div>
+            <div class="timeline-step">
+              <span>2</span>
+              <h3>EPI correto</h3>
+              <p>Apresente modelo, CA, ajuste, validade e limitações.</p>
+            </div>
+            <div class="timeline-step">
+              <span>3</span>
+              <h3>Demonstração</h3>
+              <p>Faça no corpo, com calma, mostrando erro comum e correção.</p>
+            </div>
+            <div class="timeline-step">
+              <span>4</span>
+              <h3>Prática</h3>
+              <p>Aluno ajusta o EPI e recebe feedback imediato.</p>
+            </div>
+            <div class="timeline-step">
+              <span>5</span>
+              <h3>Registro</h3>
+              <p>Confirme entendimento, presença e evidência de treinamento.</p>
+            </div>
+          </div>
+
+          <div class="flow-mini">
+            <span>Risco</span><i class="bi bi-arrow-right"></i>
+            <span>EPI</span><i class="bi bi-arrow-right"></i>
+            <span>Demonstração</span><i class="bi bi-arrow-right"></i>
+            <span>Prática</span><i class="bi bi-arrow-right"></i>
+            <span>Feedback</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 12 -->
+      <section class="slide" data-title="O que é oratória?">
+        <div class="slide-inner">
+          <span class="section-kicker">Bloco 3 | Oratória</span>
+          <h2>O que é oratória na prática? 🎤</h2>
+          <p class="slide-lead">Oratória não é falar bonito. É fazer o público entender, confiar e agir.</p>
+
+          <div class="oratory-ring">
+            <div class="ring-center">Comunicação eficaz</div>
+            <article>
+              <i class="bi bi-broadcast"></i>
+              <h3>Clareza</h3>
+              <p>Frases simples, termos explicados e conclusão objetiva.</p>
+            </article>
+            <article>
+              <i class="bi bi-speedometer2"></i>
+              <h3>Ritmo</h3>
+              <p>Velocidade adequada, pausas e ênfase no ponto crítico.</p>
+            </article>
+            <article>
+              <i class="bi bi-person-check"></i>
+              <h3>Confiança</h3>
+              <p>Postura firme, domínio técnico e fala sem desculpas.</p>
+            </article>
+            <article>
+              <i class="bi bi-compass"></i>
+              <h3>Persuasão</h3>
+              <p>Dados, exemplos reais e conexão com a rotina do público.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 13 -->
+      <section class="slide" data-title="Não leia slides">
+        <div class="slide-inner">
+          <span class="section-kicker">Erro central</span>
+          <h2>O maior erro: "ler slides" 📣</h2>
+          <p class="slide-lead">Quando o apresentador lê, ele se torna legenda do projetor. O público perde contato visual e confiança.</p>
+
+          <div class="script-comparison">
+            <article class="speech-card weak">
+              <h3>Exemplo ruim</h3>
+              <p>"Conforme está escrito no slide, é obrigatório utilizar os equipamentos de proteção individual adequados para cada atividade, observando as normas internas..."</p>
+              <span>Problema: frase longa, impessoal e sem conexão.</span>
+            </article>
+            <article class="speech-card strong">
+              <h3>Exemplo correto</h3>
+              <p>"Antes de entrar na área de corte, parem por 10 segundos: óculos ajustado, luva correta e manga presa. Esse check evita o acidente mais comum daqui."</p>
+              <span>Força: ação específica, tempo curto e relação com risco real.</span>
+            </article>
+          </div>
+
+          <div class="formula-card">
+            <strong>Fórmula de fala para cada slide</strong>
+            <span>Ideia central → exemplo da operação → ação esperada.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 14 -->
+      <section class="slide" data-title="Tom de voz">
+        <div class="slide-inner">
+          <span class="section-kicker">Voz</span>
+          <h2>Tom de voz: volume, ritmo e pausa 🔊</h2>
+          <p class="slide-lead">A voz conduz energia. Em treinamento, o tom precisa ser firme, audível e variado.</p>
+
+          <div class="voice-grid">
+            <article>
+              <i class="bi bi-volume-up"></i>
+              <h3>Volume</h3>
+              <p>Alcance a última pessoa sem gritar. Ajuste ao ambiente.</p>
+            </article>
+            <article>
+              <i class="bi bi-stopwatch"></i>
+              <h3>Velocidade</h3>
+              <p>Fale mais devagar nos riscos críticos e nas instruções.</p>
+            </article>
+            <article>
+              <i class="bi bi-pause-circle"></i>
+              <h3>Pausas</h3>
+              <p>Pausa dá tempo para absorver e marca decisões importantes.</p>
+            </article>
+            <article>
+              <i class="bi bi-activity"></i>
+              <h3>Entonação</h3>
+              <p>Varie para destacar alerta, consequência e ação.</p>
+            </article>
+          </div>
+
+          <div class="speech-simulator">
+            <div>
+              <h3>Simulador visual de ritmo</h3>
+              <p>Mova o controle e observe a leitura pedagógica do ritmo de fala.</p>
+            </div>
+            <label for="speechRate">Palavras por minuto</label>
+            <input id="speechRate" class="form-range" type="range" min="90" max="220" value="145">
+            <div class="rate-display">
+              <strong id="rateValue">145 ppm</strong>
+              <span id="rateFeedback">Ritmo adequado para treinamento técnico.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 15 -->
+      <section class="slide" data-title="Falar com segurança">
+        <div class="slide-inner">
+          <span class="section-kicker">Confiança</span>
+          <h2>Como falar com segurança 🎯</h2>
+          <p class="slide-lead">Segurança na fala nasce de preparação, começo forte e condução simples.</p>
+
+          <div class="confidence-layout">
+            <article class="opening-card">
+              <h3>Começo forte para DDS</h3>
+              <p>"Hoje vamos falar de um risco que aparece em menos de 30 segundos: colocar a mão onde a máquina ainda tem energia. No final, todo mundo precisa saber testar energia zero."</p>
+            </article>
+            <div class="confidence-list">
+              <div><span>1</span><p>Abra com problema real, dado ou pergunta direta.</p></div>
+              <div><span>2</span><p>Use frases curtas: uma ideia por frase.</p></div>
+              <div><span>3</span><p>Faça pausas após instruções críticas.</p></div>
+              <div><span>4</span><p>Mantenha contato visual com grupos diferentes.</p></div>
+              <div><span>5</span><p>Domine o ambiente: posição, som, material e tempo.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 16 -->
+      <section class="slide" data-title="Controlar nervosismo">
+        <div class="slide-inner">
+          <span class="section-kicker">Autocontrole</span>
+          <h2>Como controlar o nervosismo 🧠</h2>
+          <p class="slide-lead">Nervosismo não precisa desaparecer. Ele precisa ser administrado para não comandar sua fala.</p>
+
+          <div class="accordion-lite" data-accordion>
+            <button type="button">
+              <span><i class="bi bi-lungs"></i> Respiração antes de começar</span>
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div>
+              <p>Faça 3 ciclos: inspire por 4 segundos, segure 2, solte por 6. Isso reduz aceleração e melhora a voz.</p>
+            </div>
+
+            <button type="button">
+              <span><i class="bi bi-card-checklist"></i> Preparação objetiva</span>
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div>
+              <p>Tenha roteiro de abertura, três mensagens principais e fechamento. Não tente decorar tudo.</p>
+            </div>
+
+            <button type="button">
+              <span><i class="bi bi-anchor"></i> Ancoragem</span>
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div>
+              <p>Use uma frase de entrada, um objeto de apoio ou uma posição inicial para estabilizar a primeira fala.</p>
+            </div>
+
+            <button type="button">
+              <span><i class="bi bi-arrow-repeat"></i> Ensaio realista</span>
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div>
+              <p>Treine em voz alta, com tempo marcado, passando os slides. Ensaio silencioso não revela problemas de ritmo.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 17 -->
+      <section class="slide" data-title="Improviso">
+        <div class="slide-inner">
+          <span class="section-kicker">Adaptação</span>
+          <h2>Como improvisar sem perder autoridade ⚙️</h2>
+          <p class="slide-lead">Improviso profissional não é inventar. É reorganizar o que você sabe diante de uma situação inesperada.</p>
+
+          <div class="improv-grid">
+            <article>
+              <i class="bi bi-question-circle"></i>
+              <h3>Pergunta difícil</h3>
+              <p>Responda o que sabe, delimite o que precisa confirmar e assuma retorno com prazo.</p>
+              <strong>"Vou validar o item na NR aplicável e retorno até o fim do turno."</strong>
+            </article>
+            <article>
+              <i class="bi bi-wifi-off"></i>
+              <h3>Falha técnica</h3>
+              <p>Continue com quadro, objeto, demonstração ou conversa guiada. O conteúdo não pode depender só do projetor.</p>
+              <strong>"Sem slide, vamos fazer pelo processo: antes, durante e depois."</strong>
+            </article>
+            <article>
+              <i class="bi bi-cloud-fog2"></i>
+              <h3>Esquecimento</h3>
+              <p>Pare, olhe o roteiro, retome pela mensagem central. Pausa controlada é melhor que enrolação.</p>
+              <strong>"O ponto principal aqui é o bloqueio antes da intervenção."</strong>
+            </article>
+            <article>
+              <i class="bi bi-person-exclamation"></i>
+              <h3>Resistência</h3>
+              <p>Escute, reconheça a objeção e conecte com consequência prática.</p>
+              <strong>"Entendo a pressa. Justamente por isso o checklist precisa ser curto e obrigatório."</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 18 -->
+      <section class="slide" data-title="Prender atenção">
+        <div class="slide-inner">
+          <span class="section-kicker">Engajamento</span>
+          <h2>Como prender a atenção 👥</h2>
+          <p class="slide-lead">Adultos prestam atenção quando percebem utilidade, risco real e espaço para participação.</p>
+
+          <div class="attention-cards">
+            <button class="attention-card" type="button">
+              <i class="bi bi-book"></i>
+              <strong>Storytelling</strong>
+              <span>Conte uma situação curta: contexto, conflito, decisão e aprendizado.</span>
+              <em>Exemplo: "A manutenção era simples, mas a energia residual mudou o turno."</em>
+            </button>
+            <button class="attention-card" type="button">
+              <i class="bi bi-patch-question"></i>
+              <strong>Perguntas</strong>
+              <span>Convide a turma a diagnosticar antes de entregar a resposta.</span>
+              <em>"Qual controle falhou primeiro nessa cena?"</em>
+            </button>
+            <button class="attention-card" type="button">
+              <i class="bi bi-exclamation-triangle"></i>
+              <strong>Dados impactantes</strong>
+              <span>Use um indicador e explique sua consequência operacional.</span>
+              <em>"62% dos quase acidentes ocorreram na mesma rota."</em>
+            </button>
+            <button class="attention-card" type="button">
+              <i class="bi bi-wrench-adjustable"></i>
+              <strong>Exemplo real</strong>
+              <span>Traga linguagem, equipamento e rotina que o público reconhece.</span>
+              <em>"Na doca 3, a pressa aparece no mesmo ponto todo dia."</em>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 19 -->
+      <section class="slide" data-title="Postura corporal">
+        <div class="slide-inner">
+          <span class="section-kicker">Bloco 4 | Comunicação não verbal</span>
+          <h2>Postura corporal transmite autoridade 👷</h2>
+          <p class="slide-lead">Antes da primeira frase, o corpo já comunicou preparo, insegurança ou desorganização.</p>
+
+          <div class="posture-board">
+            <article class="posture-good">
+              <h3>✅ Postura aberta</h3>
+              <div class="body-figure open">
+                <span></span><span></span><span></span>
+              </div>
+              <ul>
+                <li>Ombros alinhados.</li>
+                <li>Mãos visíveis e naturais.</li>
+                <li>Pés firmes, base estável.</li>
+                <li>Peito aberto e olhar à frente.</li>
+              </ul>
+            </article>
+            <article class="posture-bad">
+              <h3>❌ Postura fechada</h3>
+              <div class="body-figure closed">
+                <span></span><span></span><span></span>
+              </div>
+              <ul>
+                <li>Braços cruzados durante explicação.</li>
+                <li>Olhar para baixo ou para o slide.</li>
+                <li>Balanço excessivo do corpo.</li>
+                <li>Virar as costas para a turma.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 20 -->
+      <section class="slide" data-title="Gestos">
+        <div class="slide-inner">
+          <span class="section-kicker">Gestos</span>
+          <h2>Gestos: apoio visual da fala 🧤</h2>
+          <p class="slide-lead">Gesto bom reforça a mensagem. Gesto excessivo compete com ela.</p>
+
+          <div class="gesture-grid">
+            <article class="gesture-card good">
+              <i class="bi bi-hand-index-thumb"></i>
+              <h3>Positivos</h3>
+              <p>Numerar etapas com os dedos, apontar para área visual, abrir as mãos ao convidar participação.</p>
+            </article>
+            <article class="gesture-card bad">
+              <i class="bi bi-x-diamond"></i>
+              <h3>Negativos</h3>
+              <p>Apontar agressivamente, mexer em caneta sem parar, braços presos ou mãos escondidas.</p>
+            </article>
+            <article class="gesture-card neutral">
+              <i class="bi bi-sliders"></i>
+              <h3>Equilíbrio</h3>
+              <p>Use gestos maiores para sala grande e gestos menores para reunião executiva.</p>
+            </article>
+          </div>
+
+          <div class="practice-strip">
+            <strong>Exercício rápido:</strong>
+            <span>Explique "desligar, bloquear e testar" usando um gesto para cada etapa.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 21 -->
+      <section class="slide" data-title="Contato visual">
+        <div class="slide-inner">
+          <span class="section-kicker">Olhar</span>
+          <h2>Contato visual sem constrangimento 👀</h2>
+          <p class="slide-lead">Olhar bem distribuído cria presença. Olhar fixo ou ausente cria desconforto.</p>
+
+          <div class="eye-map">
+            <div class="room-map">
+              <span>A</span><span>B</span><span>C</span>
+              <span>D</span><span>E</span><span>F</span>
+              <span>G</span><span>H</span><span>I</span>
+            </div>
+            <article>
+              <h3>Técnica dos blocos</h3>
+              <p>Divida a sala em regiões. Entregue uma frase para um bloco, mude para outro e continue. Não procure aprovação em uma pessoa só.</p>
+              <ul class="check-list">
+                <li>Olhe para grupos, não para indivíduos fixos.</li>
+                <li>Volte ao slide apenas para orientar, não para fugir.</li>
+                <li>Em auditório, alternar centro, laterais e fundo.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 22 -->
+      <section class="slide" data-title="Expressão facial">
+        <div class="slide-inner">
+          <span class="section-kicker">Expressão</span>
+          <h2>Expressão facial coerente 🙂</h2>
+          <p class="slide-lead">A expressão precisa combinar com o conteúdo. Falar de acidente sorrindo ou falar de campanha com semblante fechado gera ruído.</p>
+
+          <div class="expression-grid">
+            <article>
+              <div class="face neutral"></div>
+              <h3>Neutra</h3>
+              <p>Boa para dados, normas e transições.</p>
+            </article>
+            <article>
+              <div class="face engaged"></div>
+              <h3>Engajada</h3>
+              <p>Boa para abertura, convite e reforço positivo.</p>
+            </article>
+            <article>
+              <div class="face serious"></div>
+              <h3>Séria</h3>
+              <p>Boa para risco crítico, acidente e regra inegociável.</p>
+            </article>
+            <article>
+              <div class="face exaggerated"></div>
+              <h3>Exagerada</h3>
+              <p>Evite dramatização excessiva. Ela reduz credibilidade.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 23 -->
+      <section class="slide" data-title="Presença profissional">
+        <div class="slide-inner">
+          <span class="section-kicker">Autoridade</span>
+          <h2>Presença profissional do TST ✅</h2>
+          <p class="slide-lead">Autoridade não vem de falar duro. Vem de clareza, coerência, preparo e comportamento confiável.</p>
+
+          <div class="presence-grid">
+            <article>
+              <i class="bi bi-shield-lock"></i>
+              <h3>Autoridade técnica</h3>
+              <p>Conheça norma, procedimento, risco e limite do que está afirmando.</p>
+            </article>
+            <article>
+              <i class="bi bi-folder-check"></i>
+              <h3>Organização</h3>
+              <p>Chegue com slides testados, lista, materiais e plano B.</p>
+            </article>
+            <article>
+              <i class="bi bi-person-badge"></i>
+              <h3>Vestimenta</h3>
+              <p>Use EPI e uniforme conforme ambiente. Aparência comunica exemplo.</p>
+            </article>
+            <article>
+              <i class="bi bi-chat-square-dots"></i>
+              <h3>Linguagem</h3>
+              <p>Use termo técnico quando necessário, mas traduza para ação prática.</p>
+            </article>
+          </div>
+
+          <div class="authority-line">
+            <span>Firmeza</span>
+            <i class="bi bi-plus-lg"></i>
+            <span>Respeito</span>
+            <i class="bi bi-plus-lg"></i>
+            <span>Coerência</span>
+            <i class="bi bi-arrow-right"></i>
+            <strong>Credibilidade</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 24 -->
+      <section class="slide" data-title="Caso 1: DDS ruim">
+        <div class="slide-inner">
+          <span class="section-kicker">Bloco 5 | Casos práticos</span>
+          <h2>Caso prático 1: DDS mal executado 🚧</h2>
+          <p class="slide-lead">Ambiente industrial, troca de turno, ruído alto e equipe apressada para iniciar produção.</p>
+
+          <div class="case-layout">
+            <article class="case-story">
+              <h3>Narrativa</h3>
+              <p>O técnico abre um DDS sobre trabalho em altura lendo seis slides. Ele não pergunta nada, não mostra o cinto, não checa compreensão e encerra dizendo: "qualquer dúvida, procurem a segurança". Dois operadores conversam durante a fala.</p>
+              <p>No mesmo dia, uma atividade em plataforma é iniciada com talabarte conectado em ponto inadequado. Ninguém interrompe porque a regra não ficou concreta.</p>
+            </article>
+            <article class="case-analysis">
+              <h3>O que deu errado?</h3>
+              <ul class="icon-list">
+                <li>Mensagem longa para situação curta.</li>
+                <li>Sem demonstração visual.</li>
+                <li>Sem pergunta de checagem.</li>
+                <li>Sem ação esperada no final.</li>
+              </ul>
+              <h3>Como melhorar</h3>
+              <p>Use um cinto real, mostre ponto correto e incorreto, faça pergunta rápida e finalize com compromisso: "ninguém sobe sem conferir ancoragem".</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 25 -->
+      <section class="slide" data-title="Caso 2: EPI">
+        <div class="slide-inner">
+          <span class="section-kicker">Caso aplicado</span>
+          <h2>Caso prático 2: treinamento de EPI 🦺</h2>
+          <p class="slide-lead">Objetivo: reduzir lesões por projeção de partículas em área de acabamento.</p>
+
+          <div class="epi-training">
+            <article>
+              <i class="bi bi-eye"></i>
+              <h3>Visual</h3>
+              <p>Slide com foto do risco real, imagem do óculos correto e detalhe do ajuste lateral.</p>
+            </article>
+            <article>
+              <i class="bi bi-person-arms-up"></i>
+              <h3>Demonstração</h3>
+              <p>Técnico coloca o EPI, mostra folga incorreta e pede para um aluno corrigir.</p>
+            </article>
+            <article>
+              <i class="bi bi-chat-dots"></i>
+              <h3>Linguagem objetiva</h3>
+              <p>"Se entrar partícula, o dano é imediato. O ajuste precisa encostar sem incomodar."</p>
+            </article>
+            <article>
+              <i class="bi bi-people-fill"></i>
+              <h3>Participação</h3>
+              <p>Duplas verificam ajuste e apontam um cuidado de conservação.</p>
+            </article>
+          </div>
+
+          <div class="results-panel">
+            <strong>Resultado esperado</strong>
+            <span>Mais adesão, menos desconforto, correção imediata e registro de entendimento prático.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 26 -->
+      <section class="slide" data-title="Caso 3: Liderança">
+        <div class="slide-inner">
+          <span class="section-kicker">Caso executivo</span>
+          <h2>Caso prático 3: apresentação para liderança 📊</h2>
+          <p class="slide-lead">Contexto: aumento de acidentes em movimentação de materiais. O TST precisa convencer a diretoria a aprovar segregação de rotas.</p>
+
+          <div class="exec-layout">
+            <article class="exec-message">
+              <h3>Estrutura executiva</h3>
+              <ol>
+                <li><strong>Situação:</strong> acidentes aumentaram 40% em 90 dias.</li>
+                <li><strong>Impacto:</strong> afastamentos, paradas e risco legal.</li>
+                <li><strong>Causa:</strong> pedestres e empilhadeiras compartilham rota.</li>
+                <li><strong>Proposta:</strong> pintura, barreiras, sinalização e mudança de fluxo.</li>
+                <li><strong>Pedido:</strong> aprovação de recurso e prazo de implantação.</li>
+              </ol>
+            </article>
+            <article class="exec-slide">
+              <span>Slide executivo</span>
+              <h3>Rota compartilhada concentra 62% dos quase acidentes</h3>
+              <div class="mini-chart">
+                <span style="--h:90%"></span>
+                <span style="--h:45%"></span>
+                <span style="--h:30%"></span>
+              </div>
+              <p>Decisão solicitada: aprovar segregação física na doca 2 até 30 dias.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 27 -->
+      <section class="slide" data-title="Caso 4: SIPAT">
+        <div class="slide-inner">
+          <span class="section-kicker">Campanha</span>
+          <h2>Caso prático 4: SIPAT com engajamento 🎉</h2>
+          <p class="slide-lead">SIPAT precisa ser leve, mas não superficial. A mensagem deve continuar viva depois do evento.</p>
+
+          <div class="sipat-flow">
+            <article>
+              <span>1</span>
+              <h3>Abertura</h3>
+              <p>Pergunta direta: "Qual atitude insegura parece pequena, mas pode mudar uma vida?"</p>
+            </article>
+            <article>
+              <span>2</span>
+              <h3>Dinâmica</h3>
+              <p>Grupos identificam riscos em uma imagem da área e propõem controles.</p>
+            </article>
+            <article>
+              <span>3</span>
+              <h3>História</h3>
+              <p>Relato curto sobre quase acidente e barreira que evitou dano maior.</p>
+            </article>
+            <article>
+              <span>4</span>
+              <h3>Compromisso</h3>
+              <p>Cada participante registra uma ação preventiva para a semana.</p>
+            </article>
+          </div>
+
+          <div class="campaign-message">SIPAT forte gera conversa, memória e atitude observável.</div>
+        </div>
+      </section>
+
+      <!-- SLIDE 28 -->
+      <section class="slide" data-title="Simulação interativa">
+        <div class="slide-inner">
+          <span class="section-kicker">Tomada de decisão</span>
+          <h2>Simulação interativa: o que você faria? 🧠</h2>
+          <p class="slide-lead">Você está conduzindo um DDS. Um operador interrompe e diz: "isso é perda de tempo, a produção está atrasada".</p>
+
+          <div class="simulation">
+            <div class="sim-scene">
+              <i class="bi bi-people"></i>
+              <p>Equipe em pé, início de turno, gestor observando e clima de pressa.</p>
+            </div>
+            <div class="sim-options" role="group" aria-label="Opções de resposta">
+              <button type="button" data-sim="bad">Encerrar rápido para evitar conflito.</button>
+              <button type="button" data-sim="weak">Dizer que é obrigatório e continuar lendo.</button>
+              <button type="button" data-sim="good">Reconhecer a pressão e conectar o tema ao risco do turno.</button>
+            </div>
+            <div id="simFeedback" class="sim-feedback">Escolha uma resposta para ver o feedback.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 29 -->
+      <section class="slide" data-title="Dinâmica em grupo">
+        <div class="slide-inner">
+          <span class="section-kicker">Bloco 6 | Atividades</span>
+          <h2>Dinâmica em grupo: mini apresentação em 5 minutos 👥</h2>
+          <p class="slide-lead">O objetivo é praticar estrutura, visual, fala e postura em uma situação semelhante ao cotidiano do TST.</p>
+
+          <div class="group-activity">
+            <article>
+              <h3>Passo 1: escolher tema</h3>
+              <p>Exemplos: bloqueio de energia, uso de protetor auditivo, trabalho em altura, rota de pedestres, manuseio de químicos.</p>
+            </article>
+            <article>
+              <h3>Passo 2: montar roteiro</h3>
+              <p>Problema, risco, comportamento esperado, demonstração e fechamento.</p>
+            </article>
+            <article>
+              <h3>Passo 3: criar slides</h3>
+              <p>Máximo de 5 slides. Pouco texto, imagem forte e uma conclusão prática.</p>
+            </article>
+            <article>
+              <h3>Passo 4: apresentar</h3>
+              <p>Até 5 minutos. Todos devem falar ao menos uma parte.</p>
+            </article>
+          </div>
+
+          <div class="assignment-strip">
+            <i class="bi bi-stopwatch"></i>
+            <span>Tempo sugerido: 20 min preparação + 5 min apresentação + 3 min feedback.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 30 -->
+      <section class="slide" data-title="Rubrica">
+        <div class="slide-inner">
+          <span class="section-kicker">Avaliação</span>
+          <h2>Rubrica de avaliação profissional ✅</h2>
+          <p class="slide-lead">A avaliação deve ser clara, observável e conectada à prática profissional.</p>
+
+          <div class="rubric-table" role="table" aria-label="Rubrica de avaliação">
+            <div class="rubric-head" role="row">
+              <span>Critério</span><span>Excelente</span><span>Precisa melhorar</span>
+            </div>
+            <div role="row"><span>Visual</span><span>Slides limpos, legíveis e com hierarquia.</span><span>Texto excessivo ou contraste ruim.</span></div>
+            <div role="row"><span>Organização</span><span>Começo, meio, fim e ação esperada.</span><span>Ideias soltas ou sem conclusão.</span></div>
+            <div role="row"><span>Oratória</span><span>Voz audível, ritmo e pausas.</span><span>Leitura, monotonia ou fala acelerada.</span></div>
+            <div role="row"><span>Postura</span><span>Corpo aberto, olhar distribuído e gestos naturais.</span><span>Postura fechada ou excesso de movimento.</span></div>
+            <div role="row"><span>Domínio</span><span>Explica risco, controle e motivo.</span><span>Repete termos sem demonstrar compreensão.</span></div>
+            <div role="row"><span>Impacto</span><span>Gera entendimento e compromisso.</span><span>Não deixa claro o que fazer depois.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 31 -->
+      <section class="slide" data-title="Quiz interativo">
+        <div class="slide-inner">
+          <span class="section-kicker">Quiz</span>
+          <h2>Quiz interativo: teste sua leitura profissional 🧩</h2>
+          <p class="slide-lead">Responda às 10 perguntas. O feedback aparece automaticamente.</p>
+
+          <div class="quiz-shell">
+            <div class="quiz-status">
+              <span id="quizScore">Pontuação: 0 / 10</span>
+              <button id="resetQuiz" class="micro-reveal" type="button">Reiniciar quiz</button>
+            </div>
+
+            <div class="quiz-list">
+              <article class="quiz-question" data-correct="b">
+                <h3>1. Qual é a melhor função de um slide?</h3>
+                <button data-answer="a" type="button">Guardar todo o texto que será falado.</button>
+                <button data-answer="b" type="button">Apoiar visualmente a mensagem principal.</button>
+                <button data-answer="c" type="button">Substituir a explicação do apresentador.</button>
+                <p class="quiz-feedback"></p>
+              </article>
+
+              <article class="quiz-question" data-correct="c">
+                <h3>2. Em um DDS, o melhor fechamento é:</h3>
+                <button data-answer="a" type="button">"Era isso, obrigado."</button>
+                <button data-answer="b" type="button">"Leiam o procedimento depois."</button>
+                <button data-answer="c" type="button">Uma ação clara que a equipe deve cumprir no turno.</button>
+                <p class="quiz-feedback"></p>
+              </article>
+
+              <article class="quiz-question" data-correct="a">
+                <h3>3. Qual comportamento transmite mais autoridade?</h3>
+                <button data-answer="a" type="button">Postura aberta, voz firme e domínio do tema.</button>
+                <button data-answer="b" type="button">Falar mais alto que todos.</button>
+                <button data-answer="c" type="button">Usar muitos termos técnicos sem explicar.</button>
+                <p class="quiz-feedback"></p>
+              </article>
+
+              <article class="quiz-question" data-correct="b">
+                <h3>4. O que melhora a compreensão de dados?</h3>
+                <button data-answer="a" type="button">Tabelas grandes com todos os registros.</button>
+                <button data-answer="b" type="button">Dado principal, causa, impacto e decisão solicitada.</button>
+                <button data-answer="c" type="button">Muitos gráficos no mesmo slide.</button>
+                <p class="quiz-feedback"></p>
+              </article>
+
+              <article class="quiz-question" data-correct="c">
+                <h3>5. Uma boa técnica para nervosismo é:</h3>
+                <button data-answer="a" type="button">Falar muito rápido para terminar logo.</button>
+                <button data-answer="b" type="button">Pedir desculpas várias vezes.</button>
+                <button data-answer="c" type="button">Respirar, usar roteiro e ensaiar em voz alta.</button>
+                <p class="quiz-feedback"></p>
+              </article>
+
+              <article class="quiz-question" data-correct="a">
+                <h3>6. Em slides de segurança, cores devem:</h3>
+                <button data-answer="a" type="button">Comunicar função, alerta, risco ou conformidade.</button>
+                <button data-answer="b" type="button">Ser usadas livremente para deixar bonito.</button>
+                <button data-answer="c" type="button">Substituir texto técnico em todos os casos.</button>
+                <p class="quiz-feedback"></p>
+              </article>
+
+              <article class="quiz-question" data-correct="b">
+                <h3>7. Qual é uma resposta profissional a uma pergunta difícil?</h3>
+                <button data-answer="a" type="button">Inventar para não perder autoridade.</button>
+                <button data-answer="b" type="button">Responder o que sabe, delimitar dúvida e prometer retorno.</button>
+                <button data-answer="c" type="button">Ignorar e seguir para o próximo slide.</button>
+                <p class="quiz-feedback"></p>
+              </article>
+
+              <article class="quiz-question" data-correct="c">
+                <h3>8. Contato visual deve ser:</h3>
+                <button data-answer="a" type="button">Fixo na pessoa mais atenta.</button>
+                <button data-answer="b" type="button">Direcionado ao slide durante toda a fala.</button>
+                <button data-answer="c" type="button">Distribuído entre regiões da sala.</button>
+                <p class="quiz-feedback"></p>
+              </article>
+
+              <article class="quiz-question" data-correct="a">
+                <h3>9. Em treinamento de EPI, o que aumenta aprendizagem?</h3>
+                <button data-answer="a" type="button">Demonstração prática, ajuste e feedback.</button>
+                <button data-answer="b" type="button">Somente leitura da ficha do equipamento.</button>
+                <button data-answer="c" type="button">Vídeo longo sem prática.</button>
+                <p class="quiz-feedback"></p>
+              </article>
+
+              <article class="quiz-question" data-correct="b">
+                <h3>10. O melhor slide técnico normalmente possui:</h3>
+                <button data-answer="a" type="button">Muitos parágrafos para não esquecer nada.</button>
+                <button data-answer="b" type="button">Uma mensagem central, visual limpo e exemplo prático.</button>
+                <button data-answer="c" type="button">Todas as normas copiadas literalmente.</button>
+                <p class="quiz-feedback"></p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 32 -->
+      <section class="slide" data-title="Checklist final">
+        <div class="slide-inner">
+          <span class="section-kicker">Ferramenta final</span>
+          <h2>Checklist profissional antes de apresentar 📋</h2>
+          <p class="slide-lead">Use este checklist para preparar DDS, SIPAT, treinamentos, integrações e apresentações para liderança.</p>
+
+          <div class="checklist-grid">
+            <label><input type="checkbox"> Objetivo da apresentação está claro.</label>
+            <label><input type="checkbox"> Público e linguagem foram definidos.</label>
+            <label><input type="checkbox"> Slides têm pouco texto e boa hierarquia.</label>
+            <label><input type="checkbox"> Imagens mostram risco ou comportamento real.</label>
+            <label><input type="checkbox"> Dados têm mensagem e decisão esperada.</label>
+            <label><input type="checkbox"> Abertura foi ensaiada em voz alta.</label>
+            <label><input type="checkbox"> Há exemplos práticos do ambiente de trabalho.</label>
+            <label><input type="checkbox"> Tempo foi testado com cronômetro.</label>
+            <label><input type="checkbox"> Equipamentos, som e arquivos foram conferidos.</label>
+            <label><input type="checkbox"> Existe plano B para falha técnica.</label>
+            <label><input type="checkbox"> Fechamento tem ação esperada.</label>
+            <label><input type="checkbox"> Postura, voz e contato visual foram praticados.</label>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 33 -->
+      <section class="slide closing-slide" data-title="Encerramento">
+        <div class="slide-inner">
+          <span class="section-kicker">Encerramento</span>
+          <h2>Comunicar bem é proteger melhor 🧯</h2>
+          <p class="closing-message">A comunicação correta pode evitar acidentes, salvar vidas e fortalecer a cultura de segurança.</p>
+
+          <div class="closing-grid">
+            <article>
+              <i class="bi bi-easel"></i>
+              <h3>Slides</h3>
+              <p>Limpos, objetivos e orientados por mensagem.</p>
+            </article>
+            <article>
+              <i class="bi bi-mic"></i>
+              <h3>Oratória</h3>
+              <p>Clara, firme e conectada ao público.</p>
+            </article>
+            <article>
+              <i class="bi bi-person-standing"></i>
+              <h3>Postura</h3>
+              <p>Presença, coerência e exemplo profissional.</p>
+            </article>
+          </div>
+
+          <div class="final-call">
+            <span>O TST que comunica melhor aumenta a chance de todos voltarem para casa em segurança.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="nav-controls" aria-label="Navegação entre slides">
+      <button id="prevBtn" class="nav-button" type="button">
+        <i class="bi bi-arrow-left"></i>
+        <span>Anterior</span>
+      </button>
+      <button id="nextBtn" class="nav-button primary" type="button">
+        <span>Próximo</span>
+        <i class="bi bi-arrow-right"></i>
+      </button>
+    </nav>
+
+    <div class="keyboard-hint" aria-hidden="true">
+      <i class="bi bi-keyboard"></i>
+      Use ← →, Espaço, Home e End
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
