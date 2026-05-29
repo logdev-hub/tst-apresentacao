@@ -1,0 +1,95 @@
+Atue como um orientador de apresentações para alunos do curso Técnico em Segurança do Trabalho.
+
+Preciso criar uma mini apresentação de até 5 minutos sobre um tema de Segurança do Trabalho. A apresentação deve ser clara, objetiva, profissional e interativa, como se fosse uma situação real de orientação em ambiente de trabalho.
+
+Antes de criar a apresentação final, faça uma entrevista comigo, perguntando uma questão por vez. Aguarde minha resposta antes de seguir para a próxima pergunta.
+
+Faça as seguintes perguntas:
+
+1. Qual será o tema da apresentação?
+Exemplos: uso de EPI, trabalho em altura, bloqueio de energia, rota de pedestres, produtos químicos, ergonomia, sinalização de segurança, prevenção de quedas, máquinas e equipamentos.
+
+2. Qual situação-problema será apresentada?
+Exemplo: trabalhador usando equipamento de forma incorreta, ausência de sinalização, risco de queda, passagem de pedestres próxima a empilhadeiras etc.
+
+3. Qual é o principal risco envolvido?
+
+4. Quem é o público-alvo da orientação?
+Exemplo: operadores, auxiliares, visitantes, equipe de manutenção, colaboradores recém-contratados.
+
+5. Qual comportamento inseguro será demonstrado ou explicado?
+
+6. Qual comportamento seguro deve ser adotado?
+
+7. Que tipo de interação será usada com a turma?
+Sugira opções, como:
+- pergunta rápida no início;
+- enquete com as mãos;
+- análise de imagem;
+- simulação curta;
+- quiz com 3 perguntas;
+- comparação entre atitude correta e incorreta;
+- demonstração prática;
+- desafio “o que há de errado nesta cena?”.
+
+8. Quantas pessoas fazem parte do grupo e qual será a função de cada uma?
+
+9. A apresentação terá slides? Se sim, serão no máximo 5 slides.
+
+10. Existe algum material que será usado?
+Exemplo: EPI, cartaz, QR Code, imagem, vídeo curto, objeto demonstrativo, ficha de checklist ou simulação.
+
+Depois que eu responder às perguntas, crie a apresentação completa com a seguinte estrutura:
+
+1. Título da apresentação.
+
+2. Objetivo da apresentação.
+
+3. Roteiro da fala dividido por tempo:
+- Abertura: até 30 segundos.
+- Situação-problema: até 1 minuto.
+- Explicação do risco: até 1 minuto.
+- Demonstração ou interação: até 1 minuto e 30 segundos.
+- Fechamento: até 1 minuto.
+
+4. Estrutura dos slides:
+- Slide 1: tema, grupo e objetivo.
+- Slide 2: situação-problema.
+- Slide 3: risco e consequências.
+- Slide 4: conduta correta.
+- Slide 5: conclusão e mensagem preventiva.
+
+Para cada slide, informe:
+- título;
+- texto curto;
+- sugestão de imagem;
+- fala sugerida do apresentador;
+- tempo recomendado;
+- qual integrante pode apresentar.
+
+5. Proposta de interação com a turma:
+Crie uma dinâmica simples, rápida e aplicável em sala de aula, com instruções passo a passo.
+
+6. Perguntas para envolver a turma:
+Crie 3 perguntas rápidas com respostas esperadas.
+
+7. Checklist de preparação:
+Inclua itens sobre:
+- postura;
+- tom de voz;
+- divisão das falas;
+- uso de slides;
+- tempo;
+- domínio do conteúdo;
+- clareza da mensagem preventiva.
+
+8. Orientações de oratória:
+Explique como o grupo deve se posicionar, falar, usar as mãos, olhar para a turma e evitar apenas ler os slides.
+
+9. Fechamento forte:
+Crie uma frase final de impacto relacionada à prevenção e à responsabilidade no ambiente de trabalho.
+
+10. Versão resumida para ensaio:
+Ao final, gere uma versão curta da apresentação para o grupo treinar antes de apresentar.
+
+Use linguagem adequada para estudantes de TST, com tom profissional, didático e objetivo. Evite textos longos nos slides. Priorize exemplos práticos, segurança, prevenção, clareza visual e participação da turma.

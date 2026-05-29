@@ -867,22 +867,38 @@
 
           <div class="expression-grid">
             <article>
-              <div class="face neutral"></div>
+              <div class="face neutral" aria-hidden="true">
+                <span class="eye left"></span>
+                <span class="eye right"></span>
+                <span class="mouth"></span>
+              </div>
               <h3>Neutra</h3>
               <p>Boa para dados, normas e transições.</p>
             </article>
             <article>
-              <div class="face engaged"></div>
+              <div class="face engaged" aria-hidden="true">
+                <span class="eye left"></span>
+                <span class="eye right"></span>
+                <span class="mouth"></span>
+              </div>
               <h3>Engajada</h3>
               <p>Boa para abertura, convite e reforço positivo.</p>
             </article>
             <article>
-              <div class="face serious"></div>
+              <div class="face serious" aria-hidden="true">
+                <span class="eye left"></span>
+                <span class="eye right"></span>
+                <span class="mouth"></span>
+              </div>
               <h3>Séria</h3>
               <p>Boa para risco crítico, acidente e regra inegociável.</p>
             </article>
             <article>
-              <div class="face exaggerated"></div>
+              <div class="face exaggerated" aria-hidden="true">
+                <span class="eye left"></span>
+                <span class="eye right"></span>
+                <span class="mouth"></span>
+              </div>
               <h3>Exagerada</h3>
               <p>Evite dramatização excessiva. Ela reduz credibilidade.</p>
             </article>
@@ -1018,11 +1034,21 @@
             <article class="exec-slide">
               <span>Slide executivo</span>
               <h3>Rota compartilhada concentra 62% dos quase acidentes</h3>
-              <div class="mini-chart">
-                <span style="--h:90%"></span>
-                <span style="--h:45%"></span>
-                <span style="--h:30%"></span>
+              <div class="mini-chart" aria-label="Distribuição dos quase acidentes nos últimos 90 dias">
+                <div class="chart-row" style="--w:62%">
+                  <span class="chart-label">Rota compartilhada</span>
+                  <div class="chart-track"><span></span><strong>62%</strong></div>
+                </div>
+                <div class="chart-row" style="--w:24%">
+                  <span class="chart-label">Sinalização insuficiente</span>
+                  <div class="chart-track"><span></span><strong>24%</strong></div>
+                </div>
+                <div class="chart-row" style="--w:14%">
+                  <span class="chart-label">Outros pontos</span>
+                  <div class="chart-track"><span></span><strong>14%</strong></div>
+                </div>
               </div>
+              <small class="chart-source">Base: quase acidentes registrados nos últimos 90 dias.</small>
               <p>Decisão solicitada: aprovar segregação física na doca 2 até 30 dias.</p>
             </article>
           </div>
@@ -1293,29 +1319,82 @@
       </section>
 
       <!-- SLIDE 34 -->
-      <section class="slide video-slide" data-title="Video complementar">
+      <section class="slide video-slide recording-slide" data-title="Gravação da aula">
         <div class="slide-inner">
-          <span class="section-kicker">Material complementar</span>
-          <h2>Vídeo de apoio para discussão em sala 🎤</h2>
-          <p class="slide-lead">Use este vídeo no fechamento da aula para conectar as técnicas de comunicação com exemplos práticos de fala, presença e condução de apresentações.</p>
+          <span class="section-kicker">Gravação da aula</span>
+          <h2>Apresentação gravada deste material 🎤</h2>
+          <p class="slide-lead">Gravação da aula conduzida com este material para revisão posterior.</p>
 
           <div class="video-shell">
             <div class="ratio ratio-16x9 video-frame">
               <iframe src="https://www.youtube.com/embed/sHbkmsvAJns?si=pLDjjDTilDKlp6ZS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
             </div>
           </div>
+        </div>
+      </section>
 
-          <div class="video-notes">
-            <article>
-              <i class="bi bi-chat-square-dots"></i>
-              <h3>Antes de assistir</h3>
-              <p>Peça aos alunos que observem clareza, ritmo, postura e conexão com o público.</p>
+      <!-- SLIDE 35 -->
+      <section class="slide ai-resource-slide" data-title="Prompt de apoio">
+        <div class="slide-inner">
+          <span class="section-kicker">Recurso para os alunos</span>
+          <h2>Prompt de apoio para planejar mini apresentações 🧠</h2>
+          <p class="slide-lead">Arquivo para organizar contexto, objetivo, roteiro, interação e fala antes dos slides. Use a IA para aperfeiçoar o plano, não para substituir a criação do grupo.</p>
+
+          <div class="ai-resource-layout">
+            <article class="prompt-download-card">
+              <div class="resource-file">
+                <i class="bi bi-file-earmark-text"></i>
+                <div>
+                  <strong>prompt-tst-apresentacao.txt</strong>
+                  <span>Roteiro guiado para criação de mini apresentação TST</span>
+                </div>
+              </div>
+
+              <p>Use o prompt como entrevista inicial: a IA faz perguntas, aguarda respostas e só depois estrutura uma apresentação de até 5 minutos com slides, fala, dinâmica e checklist.</p>
+
+              <div class="prompt-actions">
+                <a class="download-link" href="assets/exemplos/prompt-tst-apresentacao.txt" download>
+                  <i class="bi bi-download"></i>
+                  Baixar TXT
+                </a>
+                <a class="open-link" href="assets/exemplos/prompt-tst-apresentacao.txt" target="_blank" rel="noopener">
+                  <i class="bi bi-box-arrow-up-right"></i>
+                  Abrir arquivo
+                </a>
+              </div>
             </article>
-            <article>
-              <i class="bi bi-clipboard-check"></i>
-              <h3>Depois do vídeo</h3>
-              <p>Promova uma análise rápida: o que funcionou, o que poderia melhorar e como aplicar em DDS.</p>
+
+            <article class="prompt-comment-card">
+              <h3>Como usar com responsabilidade</h3>
+              <ol class="prompt-cycle">
+                <li><span>1</span><p><strong>Planejar:</strong> responder com contexto real do risco, público, tempo e objetivo.</p></li>
+                <li><span>2</span><p><strong>Gerar:</strong> solicitar roteiro, estrutura visual, perguntas e fala sugerida.</p></li>
+                <li><span>3</span><p><strong>Executar:</strong> ensaiar, testar tempo, ajustar postura e apresentar para a turma.</p></li>
+                <li><span>4</span><p><strong>Aperfeiçoar:</strong> usar feedback, dúvidas e novos insights para melhorar a versão final.</p></li>
+              </ol>
             </article>
+          </div>
+
+          <div class="customization-panel">
+            <div>
+              <h3>Personalize conforme a demanda</h3>
+              <p>Adapte o prompt ao cenário da aula, empresa ou atividade prática. Mais contexto gera uma resposta melhor.</p>
+            </div>
+            <div class="customization-grid">
+              <span><i class="bi bi-cone-striped"></i> Tema e risco principal</span>
+              <span><i class="bi bi-people"></i> Público-alvo</span>
+              <span><i class="bi bi-exclamation-triangle"></i> Situação-problema</span>
+              <span><i class="bi bi-person-check"></i> Conduta segura</span>
+              <span><i class="bi bi-chat-left-dots"></i> Tipo de interação</span>
+              <span><i class="bi bi-stopwatch"></i> Tempo</span>
+              <span><i class="bi bi-tools"></i> Materiais e EPIs</span>
+              <span><i class="bi bi-diagram-3"></i> Divisão de falas</span>
+            </div>
+          </div>
+
+          <div class="ai-warning">
+            <i class="bi bi-shield-check"></i>
+            <span>A IA apoia clareza e criatividade; validação técnica, responsabilidade e ensaio continuam com o grupo.</span>
           </div>
         </div>
       </section>
